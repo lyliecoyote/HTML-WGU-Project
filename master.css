@@ -1,0 +1,177 @@
+/* master.css — Austin Lyles Portfolio */
+
+/* Universal selector */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Element selectors */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #f5f5f5;
+  color: #222222;
+  margin: 20px;
+  padding: 10px;
+}
+
+header {
+  background-color: #1a3a5c;
+  color: #ffffff;
+  padding: 15px;
+  border-bottom: 3px solid #4a90d9;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 1.1rem;
+  color: #1a3a5c;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #4a90d9;
+  padding-bottom: 4px;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+h4 {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #555555;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #a8d4ff;
+  margin-right: 15px;
+}
+
+header a {
+  color: #a8d4ff;
+}
+
+main {
+  margin: 20px auto;
+  max-width: 900px;
+  padding: 10px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+p {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #1a3a5c;
+  color: #ffffff;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  text-align: left;
+}
+
+td {
+  padding: 8px;
+  border: 1px solid #cccccc;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin: 12px 0;
+}
+
+footer {
+  background-color: #1a3a5c;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.85rem;
+}
+
+/* Class selectors */
+.meta {
+  font-size: 0.85rem;
+  color: #666666;
+  font-style: italic;
+}
+
+.highlight {
+  color: #1a7a3c;
+  font-weight: bold;
+}
+
+.skills-list {
+  list-style-type: square;
+}
+
+.bulleted {
+  list-style-type: disc;
+}
+
+.cert-list {
+  list-style-type: none;
+}
+
+/* ID selectors */
+#contact-info {
+  font-size: 0.85rem;
+  color: #c8dff5;
+  margin-top: 6px;
+}
+
+#current-date {
+  margin-bottom: 15px;
+}
+
+/* Descendant selector */
+section p {
+  font-size: 0.95rem;
+}
+
+/* Pseudo-class selectors */
+nav a:hover {
+  color: #ffffff;
+}
+
+tr:hover td {
+  background-color: #f0f6ff;
+}
+
+video {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin-top: 8px;
+}
